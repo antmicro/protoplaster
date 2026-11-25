@@ -1,0 +1,26 @@
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 7c:ed:8d:4b:90:48 brd ff:ff:ff:ff:ff:ff
+    altname enx7ced8d4b9048
+    inet 10.1.0.179/20 metric 100 brd 10.1.15.255 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::7eed:8dff:fe4b:9048/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+3: ens1: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master eth0 state UP group default qlen 1000
+    link/ether 7c:ed:8d:4b:90:48 brd ff:ff:ff:ff:ff:ff
+    altname enp0s0
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether ee:9e:ba:29:33:fe brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: tap0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN group default qlen 1000
+    link/ether d2:27:40:21:1d:5c brd ff:ff:ff:ff:ff:ff
+    inet 172.16.0.1/16 scope global tap0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::b0a5:9bff:fe39:dfd/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
